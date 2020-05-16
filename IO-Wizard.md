@@ -35,7 +35,7 @@ Path - `pages/io_wizard.py`
 
 ***
 
-* IOWizard.click_next_to_select_view_button() - Click on the Next button to select views after file is uploaded.
+* `IOWizard.click_next_to_select_view_button()` - Click on the Next button to select views after file is uploaded.
 
 ![nexttoview](https://user-images.githubusercontent.com/32678416/82115960-cf663480-976e-11ea-9597-e3a9cb8c38c2.png)
 
