@@ -5,6 +5,8 @@ Path - `pages/inventory.py`
 
 `seis_to_be_checked :: string - name of the seismic in the file path format (e.g. "/Users/aleksejpiskunov/Desktop/GV_test/test_data/seismics/2D_CRL300.sgy")`
 
+![display_seismic](https://user-images.githubusercontent.com/32678416/82148166-54c71300-985b-11ea-8819-dc7fadfd24d2.png)
+
 ***
 
 * `Inventory.setup_new_probe(seis_title, *args, **kwargs)` - Creates a new probe with/out optional parameters. Has an embedded assert for a created probes.
@@ -33,6 +35,8 @@ _Example:_
 >
 > `inventory.setup_new_probe(TB.Seismic_Test_Data.F3_DEMO_I200, seis_type='3D', probe_type='Xline',`
 >                               `il_range=[210, 280], xl_range=[750], t_range=[400, 1000])`
+
+![NewProbe](https://user-images.githubusercontent.com/32678416/82148222-a079bc80-985b-11ea-988b-f5e1d4a8f5c5.png)
 
 ***
 
