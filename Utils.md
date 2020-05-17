@@ -1,5 +1,5 @@
-### IO Wizard
-Path - `pages/io_wizard.py`
+### Utils
+Path - `pages/utils.py`
 
 The module to handle all third party actions such as Image Comparison, functions to interact with Angular elements etc.
 
