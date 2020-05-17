@@ -1,3 +1,5 @@
+![images](https://user-images.githubusercontent.com/32678416/82148514-2813fb00-985d-11ea-8cb4-5c361bd22110.png)
+
 Welcome to the GV2 Automation Framework wiki!
 
 All pages on the `Pages` sidebar corresponding to pages in the automation framework (e.g. `I/O Wizard` - `io_wizard.py` etc.)
